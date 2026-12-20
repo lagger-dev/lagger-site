@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17151a">
+  <title>lagger-dev — my arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="art-page">
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="На главную">
+      <span class="brand-mark">F</span>
+      <span>furryb0g</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">профиль</a>
+      <a href="#gallery">галерея</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="artist-header">
+      <div class="artist-avatar">
+        <img src="assets/lagger-dev.jpg" alt="Аватарка lagger-dev">
+      </div>
+      <div>
+        <p class="section-kicker">art profile</p>
+        <h1>lagger-dev</h1>
+        <p class="artist-meta">15 y.o · digital art</p>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="gallery-heading">
+        <h2>my arts</h2>
+        <span id="artCount">0 works</span>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <p class="empty-state" id="emptyState">Положите изображения в папку <b>arts</b></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>lagger-dev / 2026</span>
+    <a class="footer-link" href="index.html">главная</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="lightboxClose" type="button" aria-label="Закрыть">×</button>
+    <img id="lightboxImage" src="" alt="Просмотр работы">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
